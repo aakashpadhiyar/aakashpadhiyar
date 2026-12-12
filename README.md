@@ -9,6 +9,8 @@
 
 | Project | What it does |
 |---|---|
+| [**Indie Player Pro**](https://aakashpadhiyar.github.io/Indie-Player/) | Android player for Apple Silicon Macs: Rust engine, SwiftUI app, and an MCP server so AI agents can play and test Android apps. |
+| [**CodeLens**](https://aakashpadhiyar.github.io/codelens/) | Turns code or a GitHub repo into a dependency graph, scores it, flags cycles and hard-coded secrets, and explains the design with AI. |
 | [**StudyAI Web**](https://aakashpadhiyar.github.io/studyai-web/) | Book-anchored AI tutor. It reads PDFs, photos and scans (with OCR) and answers in English, Hindi or Gujarati. |
 | [**Trip Planner**](https://aakashpadhiyar.github.io/trip-planner/) | AI trip planner for India. It suggests routes by flight, train, bus or car, with a rupee budget, stays, hidden gems, food and a map. |
 | [**Snowfinder**](https://aakashpadhiyar.github.io/snowfinder/) | Live snow dashboard that cross-checks seven weather models and government sources. |
@@ -29,7 +31,7 @@
 
 ## 🌱 Currently
 
-- Building small AI web apps that run free, with no API key
+- Building AI agents, MCP tools and document AI for Indian languages
 - Learning more about multilingual and document AI
 - Open to **Applied AI roles**, freelance projects and **open-source collaboration**
 
@@ -37,11 +39,3 @@
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/aakashpadhiyar/)
 - 🌐 [Portfolio](https://aakashpadhiyar.github.io/)
-- 🕰️ My old account: [8140171224](https://github.com/8140171224)
-
-<sub>Ask me anything about software development. We can learn together.</sub>
-
-A few notes on it:
-- I replaced "Software Developer" with "Applied AI Engineer" to match your portfolio. Change it back if you prefer.
-- Your old pasted text had the old-account link text as "aakashpadhiyar" pointing at 8140171224. I used the number as the link text so the two accounts can't be confused.
-- The Snowfinder link and the "free, no API key" line come from your portfolio and our earlier work, so they should be accurate.
