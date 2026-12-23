@@ -1,41 +1,42 @@
 # Hi, I'm Aakash 👋
 
-**Applied AI Engineer** based in Gandhinagar, India. I build AI tools for live market briefings and for conversations with documents.
+**Applied AI Engineer** based in Gandhinagar, India. I have 5+ years of freelance experience building and deploying Python backends, LLM applications and AI automation. I founded **Bhaav Pilot** and build tools for live market research, multilingual document AI and macOS.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-aakashpadhiyar.github.io-1d2520?style=for-the-badge)](https://aakashpadhiyar.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aakashpadhiyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aakashpadhiyar/)
 
-## 🚀 What I'm building
+## 🚀 Projects
 
-| Project | What it does |
-|---|---|
-| [**Indie Player Pro**](https://aakashpadhiyar.github.io/Indie-Player/) | Android player for Apple Silicon Macs: Rust engine, SwiftUI app, and an MCP server so AI agents can play and test Android apps. |
-| [**CodeLens**](https://aakashpadhiyar.github.io/codelens/) | Turns code or a GitHub repo into a dependency graph, scores it, flags cycles and hard-coded secrets, and explains the design with AI. |
-| [**StudyAI Web**](https://aakashpadhiyar.github.io/studyai-web/) | Book-anchored AI tutor. It reads PDFs, photos and scans (with OCR) and answers in English, Hindi or Gujarati. |
-| [**Trip Planner**](https://aakashpadhiyar.github.io/trip-planner/) | AI trip planner for India. It suggests routes by flight, train, bus or car, with a rupee budget, stays, hidden gems, food and a map. |
-| [**Snowfinder**](https://aakashpadhiyar.github.io/snowfinder/) | Live snow dashboard that cross-checks seven weather models and government sources. |
-| **NSE Market Assistant** | Gemini workflow that turns NIFTY 50 data into daily briefs and Telegram alerts. |
-| **Bhaav Pilot** | NSE research and paper-trading platform (Android and web). |
+| Project | What it does | Links |
+| --- | --- | --- |
+| **NSE Market Assistant** | Turns live NIFTY 50 price and volume data into daily Gemini briefs and market-hours Telegram alerts. | [Case study](https://aakashpadhiyar.github.io/projects/nse-market-assistant.html) |
+| **Bhaav Pilot** | NSE research and paper-trading platform with live charts, stock screeners, options research and a simulated portfolio. | [Case study](https://aakashpadhiyar.github.io/projects/bhaav-pilot.html) · [Google Play](https://play.google.com/store/apps/details?id=com.aakashpadhiyar.ainsetrader) |
+| **StudyAI** | Answers questions from your own book in English, Hindi or Gujarati, with OCR for scanned pages. | [Try it](https://aakashpadhiyar.github.io/studyai-web/) · [Case study](https://aakashpadhiyar.github.io/projects/studyai.html) · [GitHub](https://github.com/aakashpadhiyar/studyai-web) |
+| **Indie Player Pro** | Runs a custom Android 12 build on Apple silicon Macs with per-game keymapping and a local MCP server for app testing. | [Website](https://aakashpadhiyar.github.io/Indie-Player/) · [Case study](https://aakashpadhiyar.github.io/projects/indie-player-pro.html) · [GitHub](https://github.com/aakashpadhiyar/Indie-Player) |
+| **CodeLens** | Maps code or a public GitHub repo as a dependency graph, flags cycles and hard-coded secrets, and offers LLM-assisted review. | [Try it](https://aakashpadhiyar.github.io/codelens/) · [Case study](https://aakashpadhiyar.github.io/projects/codelens.html) · [GitHub](https://github.com/aakashpadhiyar/codelens) |
+| **Latch** | Open-source macOS window snapping with keyboard shortcuts, edge dragging, and support for portrait and multiple monitors. | [Website](https://aakashpadhiyar.github.io/latch/) · [Case study](https://aakashpadhiyar.github.io/projects/latch.html) · [GitHub](https://github.com/aakashpadhiyar/latch) |
+| **BitMeter** | Open-source macOS menu bar monitor for CPU, GPU, memory, disk, network, temperature and battery. | [Website](https://aakashpadhiyar.github.io/bitmeter/) · [Case study](https://aakashpadhiyar.github.io/projects/bitmeter.html) · [GitHub](https://github.com/aakashpadhiyar/bitmeter) |
+| **caffai** | Open-source macOS menu bar app and macOS/Linux CLI that keeps your computer awake while a build, download or coding agent runs. | [Website](https://aakashpadhiyar.github.io/caffai/) · [Case study](https://aakashpadhiyar.github.io/projects/caffai.html) · [GitHub](https://github.com/aakashpadhiyar/caffai) |
+| **Snowfinder** | Shows past, current and forecast snowfall by location using seven weather models, an ensemble and government alerts. | [Try it](https://aakashpadhiyar.github.io/snowfinder/) · [Case study](https://aakashpadhiyar.github.io/projects/snowfinder.html) · [GitHub](https://github.com/aakashpadhiyar/snowfinder) |
+| **Trip Planner** | Plans trips across India around a rupee budget, with multimodal routes, stays, local food and a map. | [Try it](https://aakashpadhiyar.github.io/trip-planner/) · [Case study](https://aakashpadhiyar.github.io/projects/trip-planner.html) · [GitHub](https://github.com/aakashpadhiyar/trip-planner) |
+| **XDM New** | macOS download manager with pause and resume, a download queue, and Chrome and Firefox integrations. | [Releases](https://github.com/aakashpadhiyar/xdm-macos/releases) |
+| **UtsavLoop** | Android app in development for discovering local celebrations, saving events, and sharing or RSVPing to them. | [Portfolio](https://aakashpadhiyar.github.io/#utsavloop) |
 
 ## 🛠️ What I work with
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-
-**LLM apps** · prompt engineering · workflow automation · **Document AI** · OCR · NLP · **Backend** · REST APIs · WebSockets
+- **Applied AI and automation** — Claude API, Gemini API, Vertex AI, Ollama, RAG, MCP, structured outputs, prompt engineering and human review workflows
+- **Document AI and ML** — multilingual NLP, Tesseract OCR, text mining and scikit-learn
+- **Languages** — Python, JavaScript, TypeScript, SQL, Rust and Swift
+- **Backend and infrastructure** — FastAPI, Django, Django REST Framework, Django Channels, REST APIs, WebSockets, Celery, PostgreSQL, Redis, Docker, Linux, Google Cloud and DigitalOcean
+- **Web, mobile and desktop** — React, Next.js, React Native, Expo and SwiftUI
 
 ## 🌱 Currently
 
 - Building AI agents, MCP tools and document AI for Indian languages
-- Learning more about multilingual and document AI
-- Open to **Applied AI roles**, freelance projects and **open-source collaboration**
+- Maintaining open-source tools in Rust and Swift
+- Open to **applied AI roles**, freelance projects and open-source collaboration
 
 ## 📫 Reach me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/aakashpadhiyar/)
-- 🌐 [Portfolio](https://aakashpadhiyar.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/aakashpadhiyar/)
+- [Portfolio](https://aakashpadhiyar.github.io/)
